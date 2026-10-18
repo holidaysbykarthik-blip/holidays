@@ -17,13 +17,13 @@
   --color-sage-light: #8E9E88;
   --color-sage-dark: #2D352B;
 
-  --font-serif: var(--font-serif), 'Cormorant Garamond', Georgia, serif;
-  --font-sans: var(--font-sans), 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-serif: var(--font-serif), 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-sans), 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 }
 
 :root {
-  --font-serif: 'Cormorant Garamond', Georgia, serif;
-  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-serif: var(--font-serif), 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-sans), 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 }
 
 html {
