@@ -55,29 +55,25 @@ export default function AboutPage() {
               <p className="text-xs uppercase tracking-[0.25em] text-[#B79A70] font-sans font-semibold">
                 OUR MISSION
               </p>
-              <h2 className="font-serif text-3xl sm:text-4xl text-[#F4F0E7]">
-                Every trip needs to be totally unique to you.
+              <h2 className="font-condensed text-4xl sm:text-5xl md:text-[54px] font-bold uppercase tracking-[0.02em] text-[#F4F0E7] leading-[1.05]">
+                What We Do
+                <br />
+                And Why We Do It
               </h2>
-              <p className="text-[#F4F0E7]/80 text-base leading-relaxed font-light">
-                Travel isn’t just about seeing famous landmarks; it’s about the
-                rare, quiet moments that stay with you forever. The scent of
-                lemon groves above the Amalfi cliffs, the hush of Arctic snow
-                beneath dancing green skies, or stepping into an ancient temple
-                courtyard before the morning crowds arrive.
+              <p className="text-[#F4F0E7]/85 text-base sm:text-lg leading-relaxed font-light">
+                Since our founding, Avoir Travel has always been about crafting remarkable, tailor-made trips for families, couples, and private groups around the world. We spend over 100 hours getting to know you to create trips that are 200% bespoke, every single time.
               </p>
-              <p className="text-[#F4F0E7]/80 text-base leading-relaxed font-light">
-                We spend time getting to know your rhythms, dietary preferences,
-                passions, and dreams to curate trips that are 200% tailor-made,
-                every single time.
+              <p className="text-[#F4F0E7]/75 text-sm sm:text-base leading-relaxed font-light">
+                Travel isn’t just about seeing famous landmarks; it’s about the rare, quiet moments that stay with you forever. The scent of lemon groves above the Amalfi cliffs, or the hush of Arctic snow beneath dancing green skies.
               </p>
 
               <div className="pt-4">
                 <button
                   onClick={() => setIsPlanDrawerOpen(true)}
-                  className="bg-[#B79A70] hover:bg-[#9E825A] text-[#171916] px-7 py-3.5 rounded-sm font-medium text-xs uppercase tracking-wider transition-colors inline-flex items-center gap-2"
+                  className="bg-black hover:bg-[#20241f] border border-white/20 text-[#F4F0E7] px-8 py-4 rounded-sm font-sans font-bold text-xs uppercase tracking-[0.2em] transition-all inline-flex items-center gap-3 shadow-lg cursor-pointer"
                 >
-                  <span>Begin Your Journey</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <span>Plan With A Specialist</span>
+                  <ArrowRight className="w-4 h-4 text-[#B79A70]" />
                 </button>
               </div>
             </div>

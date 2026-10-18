@@ -1,7 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
+import { Oswald, Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { COMPANY_DETAILS } from "@/data/travelData";
+
+const oswald = Oswald({
+  variable: "--font-condensed",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+});
 
 const playfair = Playfair_Display({
   variable: "--font-serif",
@@ -140,7 +147,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${playfair.variable} ${jakarta.variable} scroll-smooth`}
+      className={`${oswald.variable} ${playfair.variable} ${jakarta.variable} scroll-smooth`}
     >
       <head>
         <script

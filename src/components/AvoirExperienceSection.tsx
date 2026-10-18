@@ -66,14 +66,14 @@ export default function AvoirExperienceSection({ onOpenPlanTrip }: AvoirExperien
             THE AVOIR EXPERIENCE
           </p>
 
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-[#171916] font-normal leading-[1.15] mb-6 max-w-xl">
-            Every journey should feel like it was made for you.
+          <h2 className="font-condensed text-4xl sm:text-5xl md:text-[58px] text-[#171916] font-bold uppercase tracking-[0.02em] leading-[1.04] mb-6 max-w-xl">
+            What We Do
+            <br />
+            & Why We Do It
           </h2>
 
-          <p className="text-[#171916]/80 text-sm sm:text-base font-light leading-relaxed mb-12 max-w-xl">
-            We design tailor-made itineraries with hand-picked experiences,
-            expert local guides and complete travel support, so you can explore
-            the world with ease and confidence.
+          <p className="text-[#171916]/80 text-base sm:text-lg font-light leading-relaxed mb-10 max-w-xl">
+            Since our founding, Avoir Travel has always been about crafting remarkable, tailor-made trips for couples, families, and private groups around the world. Every itinerary should feel like it was made solely for you.
           </p>
 
           {/* 5 Luxury Pillars matching the icons in reference mockup */}
@@ -97,10 +97,10 @@ export default function AvoirExperienceSection({ onOpenPlanTrip }: AvoirExperien
           <div>
             <button
               onClick={scrollToEnquiry}
-              className="bg-[#B79A70] hover:bg-[#9E825A] text-[#171916] text-[14px] font-medium tracking-[0.05em] px-8 py-3.5 rounded-sm transition-all duration-300 shadow-md hover:shadow-lg inline-flex items-center gap-2 group cursor-pointer"
+              className="bg-[#171916] hover:bg-[#2b3329] text-[#F4F0E7] text-xs font-sans font-bold tracking-[0.18em] uppercase px-8 py-4 rounded-sm transition-all duration-300 shadow-md inline-flex items-center gap-3 group cursor-pointer"
             >
               <span>Plan Your Trip with Us</span>
-              <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+              <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 text-[#B79A70]" />
             </button>
           </div>
         </div>
