@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #171916;
+  --color-forest-dark: #0f110e;
+  --color-forest-card: #20241f;
+  --color-forest-border: #2d332c;
+  --color-ivory: #F4F0E7;
+  --color-ivory-card: #EDE7DE;
+  --color-ivory-muted: #D9D2C5;
+  --color-ivory-light: #FAF8F4;
+  --color-gold: #B79A70;
+  --color-gold-hover: #9E825A;
+  --color-gold-light: #D6C29D;
+  --color-gold-muted: rgba(183, 154, 112, 0.2);
+  --color-sage: #4E5848;
+  --color-sage-light: #8E9E88;
+  --color-sage-dark: #2D352B;
+
+  --font-serif: var(--font-serif), 'Cormorant Garamond', Georgia, serif;
+  --font-sans: var(--font-sans), 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+:root {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light dark;
+}
+
+body {
+  background-color: #171916;
+  color: #F4F0E7;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Editorial Serif & Headings */
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+/* Luxury button base */
+.btn-gold {
+  background-color: #B79A70;
+  color: #171916;
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-gold:hover {
+  background-color: #9E825A;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px -5px rgba(183, 154, 112, 0.3);
+}
+
+.btn-outline-gold {
+  border: 1px solid rgba(183, 154, 112, 0.7);
+  color: #F4F0E7;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-outline-gold:hover {
+  border-color: #B79A70;
+  background-color: rgba(183, 154, 112, 0.12);
+  transform: translateY(-1px);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #171916;
+}
+::-webkit-scrollbar-thumb {
+  background: #2e352c;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B79A70;
+}
+
+/* Glass card styling */
+.glass-ivory {
+  background: rgba(244, 240, 231, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-dark {
+  background: rgba(23, 25, 22, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(183, 154, 112, 0.18);
+}
