@@ -75,11 +75,11 @@ export default function Hero({ onOpenPlanTrip }: HeroProps) {
             </p>
           </div>
 
-          {/* Headline */}
-          <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-[84px] leading-[1.04] text-[#F4F0E7] font-normal tracking-[-0.02em] mb-6">
+          {/* Headline matching Black Tomato display typography */}
+          <h1 className="font-condensed text-5xl sm:text-6xl md:text-7xl lg:text-[86px] leading-[0.98] uppercase text-[#F4F0E7] font-bold tracking-[0.02em] mb-6">
             {currentSlide.headlineLine1}
             <br />
-            <span className="italic font-light text-[#F4F0E7]/95">
+            <span className="text-[#F4F0E7]">
               {currentSlide.headlineLine2}
             </span>
           </h1>

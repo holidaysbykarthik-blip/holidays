@@ -55,7 +55,7 @@ export default function PackageDetailClient({ pkg }: { pkg: PackageTour }) {
                 </span>
               </div>
 
-              <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#F4F0E7] mb-4 font-normal tracking-[-0.01em]">
+              <h1 className="font-condensed text-4xl sm:text-5xl md:text-6xl text-[#F4F0E7] mb-4 font-bold uppercase tracking-[0.02em]">
                 {pkg.title}
               </h1>
 

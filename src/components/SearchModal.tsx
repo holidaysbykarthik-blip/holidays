@@ -59,7 +59,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search destinations, countries, or journeys..."
-              className="w-full bg-transparent text-xl sm:text-2xl font-serif text-[#F4F0E7] placeholder:text-[#F4F0E7]/40 focus:outline-none tracking-wide"
+              className="w-full bg-transparent text-xl sm:text-2xl font-sans text-[#F4F0E7] placeholder:text-[#F4F0E7]/40 focus:outline-none tracking-wide"
             />
           </div>
           <button

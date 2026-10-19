@@ -44,7 +44,7 @@ export default function DestinationDetailClient({
               <span className="font-eyebrow text-xs tracking-[0.25em] text-[#B79A70] mb-3 block">
                 {dest.region}
               </span>
-              <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl mb-4 font-normal tracking-[-0.01em]">
+              <h1 className="font-condensed text-4xl sm:text-5xl md:text-6xl lg:text-7xl mb-4 font-bold uppercase tracking-[0.02em]">
                 {dest.title}
               </h1>
               <p className="text-lg text-[#F4F0E7]/85 font-light leading-relaxed font-sans">
