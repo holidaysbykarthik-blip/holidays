@@ -109,6 +109,46 @@ export default function DestinationDetailClient({
                     Private Chauffeured & Curated
                   </span>
                 </div>
+                {dest.capital && (
+                  <div>
+                    <span className="text-[#171916]/50 block uppercase tracking-wider text-[11px] font-condensed font-bold">
+                      Capital City
+                    </span>
+                    <span className="font-semibold text-[#171916] font-sans">
+                      {dest.capital}
+                    </span>
+                  </div>
+                )}
+                {dest.currency && (
+                  <div>
+                    <span className="text-[#171916]/50 block uppercase tracking-wider text-[11px] font-condensed font-bold">
+                      Currency
+                    </span>
+                    <span className="font-semibold text-[#171916] font-sans">
+                      {dest.currency}
+                    </span>
+                  </div>
+                )}
+                {dest.language && (
+                  <div>
+                    <span className="text-[#171916]/50 block uppercase tracking-wider text-[11px] font-condensed font-bold">
+                      Official Language
+                    </span>
+                    <span className="font-semibold text-[#171916] font-sans">
+                      {dest.language}
+                    </span>
+                  </div>
+                )}
+                {dest.timeDifference && (
+                  <div>
+                    <span className="text-[#171916]/50 block uppercase tracking-wider text-[11px] font-condensed font-bold">
+                      Time Zone
+                    </span>
+                    <span className="font-semibold text-[#171916] font-sans">
+                      {dest.timeDifference}
+                    </span>
+                  </div>
+                )}
                 <div>
                   <span className="text-[#171916]/50 block uppercase tracking-wider text-[11px] font-condensed font-bold">
                     Tailor-made Options

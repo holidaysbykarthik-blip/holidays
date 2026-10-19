@@ -182,10 +182,7 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
                       {d.title} ({d.region})
                     </option>
                   ))}
-                  <option value="Turkey in Depth">Turkey in Depth</option>
-                  <option value="Sweden Northern Lights">Sweden – Northern Lights</option>
-                  <option value="Portugal Explorer">Portugal Explorer</option>
-                  <option value="Switzerland Alpine">Switzerland Alpine</option>
+                  <option value="Other / Multiple Destinations">Other / Multiple Destinations</option>
                 </select>
               </div>
 

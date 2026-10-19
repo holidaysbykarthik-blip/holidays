@@ -1,15 +1,11 @@
-export interface Destination {
-  id: string;
-  slug: string;
-  title: string;
-  subtitle: string;
-  region: string;
-  image: string;
-  description: string;
-  bestTimeToVisit: string;
-  featuredExperiences: string[];
-  popularPackages: string[];
-}
+export type { Destination } from "./allDestinations";
+export {
+  DESTINATIONS,
+  COUNTRY_DESTINATIONS,
+  FEATURED_DESTINATIONS,
+  DESTINATION_CATEGORIES,
+  REGIONAL_SLUGS,
+} from "./allDestinations";
 
 export interface PackageTour {
   id: string;
@@ -78,111 +74,6 @@ export const HERO_SLIDES: HeroSlide[] = [
     headlineLine2: "Effortless Elegance.",
     description: "Unwind in alpine chalets, panoramic glass trains, and Michelin-starred mountain dining.",
     image: "https://images.unsplash.com/photo-1502784444187-359ac186c5bb?q=80&w=2000&auto=format&fit=crop",
-  },
-];
-
-export const DESTINATIONS: Destination[] = [
-  {
-    id: "islands",
-    slug: "islands",
-    title: "Islands",
-    subtitle: "Pristine atolls, turquoise lagoons & secluded sanctuaries",
-    region: "Indian Ocean & Pacific",
-    image: "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1200&auto=format&fit=crop",
-    description: "From the untouched atolls of the Maldives to the dramatic granite boulders of Seychelles and lush volcanic peaks of Mauritius, our island escapes redefine serenity and seclusion.",
-    bestTimeToVisit: "November to April",
-    featuredExperiences: [
-      "Private overwater villa stays with personal butler",
-      "Sunset dolphin cruises on luxury catamarans",
-      "Underwater dining and private coral reef restoration",
-      "Sandbank champagne dinners under the stars",
-    ],
-    popularPackages: ["maldives-overwater-retreat"],
-  },
-  {
-    id: "europe",
-    slug: "europe",
-    title: "Europe",
-    subtitle: "Historic grandeur, dramatic coastlines & alpine majesty",
-    region: "Western & Southern Europe",
-    image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200&auto=format&fit=crop",
-    description: "Immerse yourself in centuries of culture, sun-drenched Mediterranean coastlines, Swiss alpine wonderlands, and romantic Parisian avenues crafted with private access and curated pacing.",
-    bestTimeToVisit: "May to October",
-    featuredExperiences: [
-      "Private yacht charters along the Amalfi and French Riviera",
-      "Skip-the-line private curator tours of iconic art galleries",
-      "Exclusive vineyard tastings in Bordeaux and Douro Valley",
-      "First-class panoramic alpine rail journeys",
-    ],
-    popularPackages: ["portugal-explorer", "turkey-in-depth", "switzerland-alpine-elegance"],
-  },
-  {
-    id: "middle-east",
-    slug: "middle-east",
-    title: "Middle East",
-    subtitle: "Ancient wonders, dramatic desert dunes & futuristic luxury",
-    region: "Middle East & Arabia",
-    image: "https://images.unsplash.com/photo-1568322445389-f64ac2515020?q=80&w=1200&auto=format&fit=crop",
-    description: "Step into legendary antiquity from the rose-red rock carvings of Petra to the shimmering ultramodern skyline of Dubai and the celestial quietude of desert glamping.",
-    bestTimeToVisit: "October to April",
-    featuredExperiences: [
-      "Candlelit private evening tours of the Petra Treasury",
-      "Desert luxury pavilion stays with private falconry displays",
-      "VIP architectural tours in Dubai and Doha",
-      "Helicopter flyovers over the Red Sea coastline",
-    ],
-    popularPackages: ["middle-east-desert-wonders"],
-  },
-  {
-    id: "australia",
-    slug: "australia",
-    title: "Australia",
-    subtitle: "Vibrant coastal cities, ancient red earth & great reef waters",
-    region: "Oceania",
-    image: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?q=80&w=1200&auto=format&fit=crop",
-    description: "Experience the striking contrast of Sydney’s harbour vibrancy, the ancient spiritual heartbeat of Uluru, world-class cool-climate vineyards, and the kaleidoscope of the Great Barrier Reef.",
-    bestTimeToVisit: "September to November & March to May",
-    featuredExperiences: [
-      "Private seaplane flights to secluded Whitsunday beaches",
-      "Behind-the-scenes Sydney Opera House access and chef tables",
-      "Indigenous-guided explorations through sacred wilderness",
-      "Bespoke wine tasting tours through Barossa and Yarra Valley",
-    ],
-    popularPackages: ["australia-highlights"],
-  },
-  {
-    id: "new-zealand",
-    slug: "new-zealand",
-    title: "New Zealand",
-    subtitle: "Dramatic fjords, snow-capped peaks & world-renowned lodges",
-    region: "Australasia",
-    image: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1200&auto=format&fit=crop",
-    description: "A pristine sanctuary of dramatic landscapes, pure alpine air, cinematic fjords, and some of the world's most prestigious luxury eco-lodges.",
-    bestTimeToVisit: "December to March",
-    featuredExperiences: [
-      "Helicopter landings atop glaciers in the Southern Alps",
-      "Private catamaran charters through Milford Sound",
-      "World-class Pinot Noir tastings in Central Otago",
-      "Private geothermal hot springs and Maori cultural evenings",
-    ],
-    popularPackages: ["new-zealand-pure-wonders"],
-  },
-  {
-    id: "south-asia",
-    slug: "south-asia",
-    title: "South Asia",
-    subtitle: "Ancient temples, spice hills, emerald tea estates & tropical shores",
-    region: "South & Southeast Asia",
-    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200&auto=format&fit=crop",
-    description: "Discover sacred traditions, mystical jungle temples, emerald tea plantations, and tranquil private beach villas across Bali, Sri Lanka, Vietnam, and Thailand.",
-    bestTimeToVisit: "November to April",
-    featuredExperiences: [
-      "Private blessings with master priests in historic Balinese water temples",
-      "Restored colonial tea plantation bungalow retreats in Sri Lanka",
-      "Private junk boat expeditions through hidden Halong Bay coves",
-      "Exclusive culinary masterclasses with Michelin-starred chefs",
-    ],
-    popularPackages: ["bali-luxury-wellness"],
   },
 ];
 

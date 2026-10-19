@@ -145,7 +145,7 @@ export default function Footer() {
               Popular Destinations
             </h4>
             <ul className="space-y-3 text-sm text-[#F4F0E7]/70 font-sans">
-              {DESTINATIONS.map((dest) => (
+              {DESTINATIONS.slice(0, 7).map((dest) => (
                 <li key={dest.id}>
                   <Link
                     href={`/destinations/${dest.slug}`}
@@ -155,6 +155,15 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/destinations"
+                  className="text-[#B79A70] hover:text-white transition-colors font-condensed font-bold uppercase tracking-wider text-xs inline-flex items-center gap-1 pt-1"
+                >
+                  <span>View All 35+ Destinations</span>
+                  <span>→</span>
+                </Link>
+              </li>
             </ul>
           </div>
 

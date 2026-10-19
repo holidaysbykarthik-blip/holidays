@@ -36,7 +36,9 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
     (d) =>
       d.title.toLowerCase().includes(query.toLowerCase()) ||
       d.region.toLowerCase().includes(query.toLowerCase()) ||
-      d.description.toLowerCase().includes(query.toLowerCase())
+      d.description.toLowerCase().includes(query.toLowerCase()) ||
+      (d.capital && d.capital.toLowerCase().includes(query.toLowerCase())) ||
+      (d.category && d.category.toLowerCase().includes(query.toLowerCase()))
   );
 
   const filteredPackages = PACKAGES.filter(

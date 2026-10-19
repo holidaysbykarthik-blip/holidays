@@ -197,11 +197,7 @@ export default function EnquirySection() {
                               {d.title} ({d.region})
                             </option>
                           ))}
-                          <option value="Turkey">Turkey</option>
-                          <option value="Sweden / Lapland">Sweden / Lapland</option>
-                          <option value="Portugal">Portugal</option>
-                          <option value="Switzerland">Switzerland</option>
-                          <option value="Other">Other / Multiple Countries</option>
+                          <option value="Other / Multiple Destinations">Other / Multiple Destinations</option>
                         </select>
                       </div>
                     </div>

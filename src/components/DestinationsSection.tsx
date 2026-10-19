@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { DESTINATIONS } from "@/data/travelData";
+import { FEATURED_DESTINATIONS } from "@/data/travelData";
 
 export default function DestinationsSection() {
   return (
@@ -37,7 +37,7 @@ export default function DestinationsSection() {
 
         {/* 6 Tall Editorial Columns / Grid matching reference image */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 md:gap-4">
-          {DESTINATIONS.map((dest) => (
+          {FEATURED_DESTINATIONS.map((dest) => (
             <Link
               key={dest.id}
               href={`/destinations/${dest.slug}`}
