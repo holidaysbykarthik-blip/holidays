@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import StartYourJourneySection from "@/components/StartYourJourneySection";
 import DestinationsSection from "@/components/DestinationsSection";
 import CuratedPackagesSection from "@/components/CuratedPackagesSection";
 import AvoirExperienceSection from "@/components/AvoirExperienceSection";
@@ -26,6 +27,9 @@ export default function HomePage() {
       <main className="flex-grow">
         {/* Full-screen Cinematic Hero */}
         <Hero onOpenPlanTrip={() => setIsPlanDrawerOpen(true)} />
+
+        {/* Start Your Journey (Interactive Black Tomato 5-Column Inspiration Grid) */}
+        <StartYourJourneySection />
 
         {/* Discover Our Destinations (Warm Ivory 6-Column Layout) */}
         <DestinationsSection />
