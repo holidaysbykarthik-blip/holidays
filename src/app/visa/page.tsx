@@ -47,14 +47,15 @@ export default function VisaPage() {
       <main className="flex-grow pt-32 pb-24 px-6 md:px-12">
         <div className="max-w-7xl mx-auto">
           {/* Header */}
+          {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <p className="text-xs uppercase tracking-[0.25em] text-[#B79A70] font-sans font-semibold mb-3">
+            <p className="font-eyebrow text-xs tracking-[0.25em] text-[#B79A70] mb-3">
               EFFORTLESS IMMIGRATION & ADVISORY
             </p>
-            <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#F4F0E7] mb-6">
+            <h1 className="font-condensed text-4xl sm:text-5xl md:text-6xl text-[#F4F0E7] font-bold uppercase tracking-[0.02em] leading-[1.05] mb-6">
               End-to-End Visa Assistance
             </h1>
-            <p className="text-[#F4F0E7]/75 text-base sm:text-lg leading-relaxed">
+            <p className="text-[#F4F0E7]/75 text-base sm:text-lg leading-relaxed font-sans font-light">
               We assist you with E-Visas, sticker visas, document verification,
               biometric scheduling, and interview preparation with 99.4% approval
               success.
@@ -101,10 +102,10 @@ export default function VisaPage() {
                     </span>
                     <IconComp className="w-6 h-6 text-[#B79A70] stroke-[1.5]" />
                   </div>
-                  <h3 className="font-serif text-xl text-[#F4F0E7] mb-2.5">
+                  <h3 className="font-condensed text-xl text-[#F4F0E7] font-bold uppercase tracking-wide mb-2.5">
                     {s.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#F4F0E7]/70 leading-relaxed">
+                  <p className="text-xs sm:text-sm text-[#F4F0E7]/70 leading-relaxed font-sans font-light">
                     {s.desc}
                   </p>
                 </div>
@@ -121,10 +122,10 @@ export default function VisaPage() {
                   <div className="w-16 h-16 rounded-full bg-[#B79A70]/20 text-[#B79A70] flex items-center justify-center mx-auto mb-4">
                     <CheckCircle2 className="w-8 h-8" />
                   </div>
-                  <h3 className="font-serif text-3xl mb-2 text-[#171916]">
+                  <h3 className="font-condensed text-3xl font-bold uppercase tracking-wide mb-2 text-[#171916]">
                     Visa Request Registered
                   </h3>
-                  <p className="text-sm text-[#171916]/75 max-w-md mx-auto mb-6">
+                  <p className="text-sm text-[#171916]/75 max-w-md mx-auto mb-6 font-sans">
                     Our Bangalore Visa Desk has received your inquiry for{" "}
                     <strong>{selectedCountry}</strong>. An advisor will review
                     your checklist and contact you.
@@ -133,7 +134,7 @@ export default function VisaPage() {
                     href={`https://wa.me/${COMPANY_DETAILS.whatsappNumber.replace("+", "")}?text=${whatsappMessage}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-sm text-xs uppercase tracking-wider font-semibold"
+                    className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-sm text-xs uppercase tracking-[0.14em] font-condensed font-bold"
                   >
                     <Phone className="w-4 h-4" />
                     <span>Instant WhatsApp Consultation</span>
@@ -141,22 +142,22 @@ export default function VisaPage() {
                 </div>
               ) : (
                 <>
-                  <h3 className="font-serif text-2xl sm:text-3xl text-[#171916] mb-2">
+                  <h3 className="font-condensed text-2xl sm:text-3xl font-bold uppercase tracking-wide text-[#171916] mb-2">
                     Check Visa Requirements & Apply
                   </h3>
-                  <p className="text-xs text-[#171916]/65 mb-8">
+                  <p className="text-xs text-[#171916]/65 mb-8 font-sans">
                     Select your destination country to begin swift visa advisory.
                   </p>
 
                   <form onSubmit={handleSubmit} className="space-y-4">
                     <div>
-                      <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                      <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                         Which Country Are You Going To? *
                       </label>
                       <select
                         value={selectedCountry}
                         onChange={(e) => setSelectedCountry(e.target.value)}
-                        className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                        className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                       >
                         {VISA_COUNTRIES.map((group) => (
                           <optgroup key={group.region} label={group.region}>
@@ -172,7 +173,7 @@ export default function VisaPage() {
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                        <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                           Full Name *
                         </label>
                         <input
@@ -181,11 +182,11 @@ export default function VisaPage() {
                           value={fullName}
                           onChange={(e) => setFullName(e.target.value)}
                           placeholder="Your full name as on passport"
-                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                         />
                       </div>
                       <div>
-                        <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                        <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                           Phone / WhatsApp Number *
                         </label>
                         <input
@@ -194,14 +195,14 @@ export default function VisaPage() {
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
                           placeholder="+91 87542..."
-                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                         />
                       </div>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                        <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                           Email Address *
                         </label>
                         <input
@@ -210,17 +211,17 @@ export default function VisaPage() {
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
                           placeholder="email@example.com"
-                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                         />
                       </div>
                       <div>
-                        <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                        <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                           Visa Category
                         </label>
                         <select
                           value={visaType}
                           onChange={(e) => setVisaType(e.target.value)}
-                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                         >
                           <option value="Tourist / Leisure Visa">Tourist / Leisure Visa</option>
                           <option value="Business / Conference Visa">Business / Conference Visa</option>
@@ -231,7 +232,7 @@ export default function VisaPage() {
 
                     <button
                       type="submit"
-                      className="w-full bg-[#B79A70] hover:bg-[#9E825A] text-[#171916] font-medium py-3.5 rounded-sm text-sm tracking-wider uppercase transition-colors shadow-md mt-4 flex items-center justify-center gap-2 cursor-pointer"
+                      className="w-full btn-gold py-3.5 rounded-sm text-sm tracking-[0.16em] transition-colors shadow-md mt-4 flex items-center justify-center gap-2 cursor-pointer"
                     >
                       <span>Submit Visa Application Enquiry</span>
                       <ArrowRight className="w-4 h-4" />
@@ -243,7 +244,7 @@ export default function VisaPage() {
 
             {/* Why Choose Avoir Visa Desk */}
             <div className="lg:col-span-5 bg-[#20241F] border border-white/10 rounded-sm p-8 sm:p-10 space-y-6">
-              <h3 className="font-serif text-2xl text-[#F4F0E7]">
+              <h3 className="font-condensed text-2xl font-bold uppercase tracking-wide text-[#F4F0E7]">
                 Why Avoir Visa Assistance?
               </h3>
 

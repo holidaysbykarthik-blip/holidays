@@ -31,12 +31,12 @@ export default function Footer() {
               <span className="font-serif text-3xl font-light tracking-[0.25em] text-[#F4F0E7] group-hover:text-[#B79A70] transition-colors">
                 AVOIR
               </span>
-              <span className="block text-[10px] tracking-[0.45em] text-[#B79A70] -mt-1 font-sans">
+              <span className="block text-[10px] tracking-[0.45em] text-[#B79A70] -mt-1 font-condensed font-bold uppercase">
                 TRAVEL
               </span>
             </Link>
 
-            <p className="text-[#F4F0E7]/70 text-sm leading-relaxed mb-6 max-w-sm">
+            <p className="text-[#F4F0E7]/70 text-sm leading-relaxed mb-6 max-w-sm font-sans font-light">
               Bespoke international journeys, crafted with care, for travellers
               who seek more.
             </p>
@@ -84,10 +84,10 @@ export default function Footer() {
 
           {/* Column 2: Quick Links */}
           <div className="lg:col-span-2">
-            <h4 className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#F4F0E7] mb-5">
+            <h4 className="font-eyebrow text-xs tracking-[0.22em] text-[#F4F0E7] mb-5">
               Quick Links
             </h4>
-            <ul className="space-y-3 text-sm text-[#F4F0E7]/70">
+            <ul className="space-y-3 text-sm text-[#F4F0E7]/70 font-sans">
               <li>
                 <Link
                   href="/journeys"
@@ -141,10 +141,10 @@ export default function Footer() {
 
           {/* Column 3: Popular Destinations */}
           <div className="lg:col-span-2">
-            <h4 className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#F4F0E7] mb-5">
+            <h4 className="font-eyebrow text-xs tracking-[0.22em] text-[#F4F0E7] mb-5">
               Popular Destinations
             </h4>
-            <ul className="space-y-3 text-sm text-[#F4F0E7]/70">
+            <ul className="space-y-3 text-sm text-[#F4F0E7]/70 font-sans">
               {DESTINATIONS.map((dest) => (
                 <li key={dest.id}>
                   <Link
@@ -160,7 +160,7 @@ export default function Footer() {
 
           {/* Column 4: Stay Inspired & Newsletter */}
           <div className="lg:col-span-4">
-            <h4 className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#F4F0E7] mb-5">
+            <h4 className="font-eyebrow text-xs tracking-[0.22em] text-[#F4F0E7] mb-5">
               Stay Inspired
             </h4>
 

@@ -17,20 +17,15 @@
   --color-sage-light: #8E9E88;
   --color-sage-dark: #2D352B;
 
-  --font-condensed: var(--font-condensed), 'Oswald', 'Bebas Neue', 'Barlow Condensed', sans-serif;
+  --font-condensed: var(--font-condensed), 'Oswald', 'AlternateGotNo1D', 'Bebas Neue', 'Barlow Condensed', sans-serif;
   --font-serif: var(--font-serif), 'Playfair Display', Georgia, 'Times New Roman', serif;
   --font-sans: var(--font-sans), 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 }
 
 :root {
-  --font-condensed: var(--font-condensed), 'Oswald', 'Bebas Neue', 'Barlow Condensed', sans-serif;
+  --font-condensed: var(--font-condensed), 'Oswald', 'AlternateGotNo1D', 'Bebas Neue', 'Barlow Condensed', sans-serif;
   --font-serif: var(--font-serif), 'Playfair Display', Georgia, 'Times New Roman', serif;
   --font-sans: var(--font-sans), 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-}
-
-.font-condensed {
-  font-family: var(--font-condensed);
-  letter-spacing: 0.02em;
 }
 
 html {
@@ -44,19 +39,52 @@ body {
   font-family: var(--font-sans);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-/* Editorial Serif & Headings */
-h1, h2, h3, h4, .font-serif {
+/* Typography Hierarchy Matching Black Tomato */
+.font-condensed {
+  font-family: var(--font-condensed);
+  letter-spacing: 0.03em;
+}
+
+.font-nav {
+  font-family: var(--font-condensed);
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.font-eyebrow {
+  font-family: var(--font-condensed);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  font-size: 0.75rem;
+}
+
+.font-display-title {
+  font-family: var(--font-condensed);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+}
+
+.font-serif-editorial {
   font-family: var(--font-serif);
-  letter-spacing: -0.01em;
+  font-style: italic;
+  font-weight: 400;
 }
 
 /* Luxury button base */
 .btn-gold {
   background-color: #B79A70;
   color: #171916;
-  font-weight: 500;
+  font-family: var(--font-condensed);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .btn-gold:hover {
@@ -65,9 +93,28 @@ h1, h2, h3, h4, .font-serif {
   box-shadow: 0 10px 25px -5px rgba(183, 154, 112, 0.3);
 }
 
+.btn-black-tomato {
+  background-color: #171916;
+  color: #F4F0E7;
+  font-family: var(--font-condensed);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-black-tomato:hover {
+  background-color: #2b3329;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
+}
+
 .btn-outline-gold {
   border: 1px solid rgba(183, 154, 112, 0.7);
   color: #F4F0E7;
+  font-family: var(--font-condensed);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .btn-outline-gold:hover {

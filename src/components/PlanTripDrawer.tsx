@@ -68,10 +68,10 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
         {/* Header */}
         <div className="p-6 md:p-8 border-b border-[#171916]/10 flex items-center justify-between sticky top-0 bg-[#EDE7DE]/95 backdrop-blur-md z-10">
           <div>
-            <p className="text-[11px] tracking-[0.25em] uppercase text-[#B79A70] font-sans font-semibold">
+            <p className="font-eyebrow text-xs tracking-[0.25em] text-[#B79A70]">
               BESPOKE PLANNING
             </p>
-            <h3 className="font-serif text-2xl sm:text-3xl font-medium text-[#171916]">
+            <h3 className="font-condensed text-2xl sm:text-3xl font-bold uppercase tracking-wide text-[#171916]">
               Plan Your Trip
             </h3>
           </div>
@@ -91,10 +91,10 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
               <div className="w-16 h-16 rounded-full bg-[#B79A70]/20 text-[#B79A70] flex items-center justify-center mb-5">
                 <CheckCircle2 className="w-8 h-8" />
               </div>
-              <h4 className="font-serif text-2xl text-[#171916] mb-2">
+              <h4 className="font-condensed text-2xl font-bold uppercase tracking-wide text-[#171916] mb-2">
                 Enquiry Received
               </h4>
-              <p className="text-sm text-[#171916]/75 mb-6 leading-relaxed">
+              <p className="text-sm text-[#171916]/75 mb-6 leading-relaxed font-sans">
                 Thank you, {formData.name}. Our private travel designer will
                 reach out shortly via WhatsApp or email.
               </p>
@@ -102,14 +102,14 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
                 href={`https://wa.me/${COMPANY_DETAILS.whatsappNumber.replace("+", "")}?text=${whatsappMessage}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full bg-[#25D366] hover:bg-[#20bd5a] text-white py-3 rounded-sm font-medium text-xs tracking-wider uppercase flex items-center justify-center gap-2 mb-3"
+                className="w-full bg-[#25D366] hover:bg-[#20bd5a] text-white py-3.5 rounded-sm font-condensed font-bold text-xs tracking-[0.14em] uppercase flex items-center justify-center gap-2 mb-3"
               >
                 <Phone className="w-4 h-4" />
                 <span>Connect on WhatsApp Now</span>
               </a>
               <button
                 onClick={() => setIsSubmitted(false)}
-                className="text-xs text-[#171916]/60 underline hover:text-[#171916]"
+                className="text-xs text-[#171916]/60 underline hover:text-[#171916] font-sans"
               >
                 Send another enquiry
               </button>
@@ -117,7 +117,7 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4">
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                   Full Name *
                 </label>
                 <input
@@ -128,13 +128,13 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
                     setFormData({ ...formData, name: e.target.value })
                   }
                   placeholder="e.g. Eleanor Vance"
-                  className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                  className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                 />
               </div>
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                  <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                     Email *
                   </label>
                   <input
@@ -145,11 +145,11 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
                       setFormData({ ...formData, email: e.target.value })
                     }
                     placeholder="email@example.com"
-                    className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                    className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                  <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                     Phone / WA *
                   </label>
                   <input
@@ -160,13 +160,13 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
                       setFormData({ ...formData, phone: e.target.value })
                     }
                     placeholder="+91..."
-                    className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                    className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                   Destination of Interest
                 </label>
                 <select
@@ -174,7 +174,7 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
                   onChange={(e) =>
                     setFormData({ ...formData, destination: e.target.value })
                   }
-                  className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                  className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                 >
                   <option value="">Select Destination</option>
                   {DESTINATIONS.map((d) => (
@@ -191,7 +191,7 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                  <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                     Approximate Dates
                   </label>
                   <input
@@ -201,11 +201,11 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
                       setFormData({ ...formData, travelMonth: e.target.value })
                     }
                     placeholder="e.g. Nov 2026"
-                    className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                    className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                  <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                     Travellers
                   </label>
                   <select
@@ -213,7 +213,7 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
                     onChange={(e) =>
                       setFormData({ ...formData, travellers: e.target.value })
                     }
-                    className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70]"
+                    className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] font-sans"
                   >
                     <option value="Solo">1 Solo</option>
                     <option value="Couple">2 Adults (Couple)</option>
@@ -224,7 +224,7 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
               </div>
 
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#171916]/80 mb-1">
+                <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1">
                   Trip Style & Desires
                 </label>
                 <textarea
@@ -234,14 +234,14 @@ export default function PlanTripDrawer({ isOpen, onClose }: PlanTripDrawerProps)
                     setFormData({ ...formData, notes: e.target.value })
                   }
                   placeholder="Tell us about special occasions, luxury preferences, or must-see places..."
-                  className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] resize-none"
+                  className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-3.5 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] resize-none font-sans"
                 />
               </div>
 
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-[#B79A70] hover:bg-[#9E825A] text-[#171916] font-medium py-3 rounded-sm text-sm tracking-wide flex items-center justify-center gap-2 transition-all cursor-pointer shadow-md mt-6"
+                className="w-full btn-gold py-3.5 rounded-sm text-sm tracking-[0.16em] flex items-center justify-center gap-2 cursor-pointer mt-6"
               >
                 {isSubmitting ? (
                   <span>Submitting...</span>

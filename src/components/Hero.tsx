@@ -70,7 +70,7 @@ export default function Hero({ onOpenPlanTrip }: HeroProps) {
           {/* Subheadline Tag */}
           <div className="inline-flex items-center gap-3 mb-6">
             <span className="w-8 h-[1px] bg-[#B79A70]" />
-            <p className="text-[#D6C29D] text-xs md:text-[13px] tracking-[0.25em] uppercase font-sans font-medium">
+            <p className="text-[#D6C29D] font-eyebrow text-xs md:text-[13px] tracking-[0.25em]">
               {currentSlide.subheadline}
             </p>
           </div>
@@ -85,7 +85,7 @@ export default function Hero({ onOpenPlanTrip }: HeroProps) {
           </h1>
 
           {/* Subtitle / Paragraph */}
-          <p className="text-[#F4F0E7]/85 text-base sm:text-lg md:text-xl font-light leading-relaxed max-w-xl mb-9">
+          <p className="text-[#F4F0E7]/85 text-base sm:text-lg md:text-xl font-light leading-relaxed max-w-xl mb-9 font-sans">
             {currentSlide.description}
           </p>
 
@@ -93,7 +93,7 @@ export default function Hero({ onOpenPlanTrip }: HeroProps) {
           <div className="flex flex-wrap items-center gap-4 sm:gap-5">
             <Link
               href="/journeys"
-              className="bg-[#B79A70] hover:bg-[#9E825A] text-[#171916] text-[14px] font-medium tracking-[0.05em] px-7 py-3.5 rounded-sm transition-all duration-300 shadow-lg hover:shadow-xl hover:translate-y-[-1px] flex items-center gap-2.5 group cursor-pointer"
+              className="btn-gold text-[13px] px-7 py-3.5 rounded-sm flex items-center gap-2.5 group cursor-pointer"
             >
               <span>Explore Our Journeys</span>
               <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -107,7 +107,7 @@ export default function Hero({ onOpenPlanTrip }: HeroProps) {
                   scrollToSection("enquiry-section");
                 }
               }}
-              className="border border-[#F4F0E7]/40 hover:border-[#B79A70] text-[#F4F0E7] hover:text-[#B79A70] hover:bg-white/5 text-[14px] font-medium tracking-[0.05em] px-7 py-3.5 rounded-sm transition-all duration-300 cursor-pointer"
+              className="btn-outline-gold text-[13px] px-7 py-3.5 rounded-sm cursor-pointer"
             >
               Plan Your Escape
             </button>
@@ -118,7 +118,7 @@ export default function Hero({ onOpenPlanTrip }: HeroProps) {
       {/* Left Vertical "SCROLL" Indicator */}
       <div className="hidden md:flex absolute left-8 bottom-16 z-20 flex-col items-center gap-3">
         <span
-          className="text-[10px] tracking-[0.35em] text-[#F4F0E7]/60 uppercase font-sans"
+          className="text-[10px] tracking-[0.35em] text-[#F4F0E7]/60 uppercase font-condensed font-bold"
           style={{ writingMode: "vertical-rl", transform: "rotate(180deg)" }}
         >
           SCROLL
@@ -130,16 +130,16 @@ export default function Hero({ onOpenPlanTrip }: HeroProps) {
       <div className="absolute right-6 md:right-12 bottom-10 md:bottom-14 z-20 flex items-center gap-6 sm:gap-8 bg-black/30 backdrop-blur-md px-5 py-3 rounded-full border border-white/10">
         {/* Location Tag */}
         <div className="text-right">
-          <p className="text-[11px] md:text-xs tracking-[0.2em] uppercase text-[#F4F0E7] font-sans font-semibold">
+          <p className="text-[11px] md:text-xs tracking-[0.2em] uppercase text-[#F4F0E7] font-condensed font-bold">
             {currentSlide.location}
           </p>
-          <p className="text-[9px] md:text-[10px] tracking-[0.25em] uppercase text-[#B79A70] font-sans">
+          <p className="text-[9px] md:text-[10px] tracking-[0.25em] uppercase text-[#B79A70] font-condensed font-bold">
             {currentSlide.country}
           </p>
         </div>
 
         {/* Counter */}
-        <span className="text-xs md:text-sm font-sans tracking-[0.2em] text-[#F4F0E7]/80 font-light border-l border-white/20 pl-5">
+        <span className="text-xs md:text-sm font-condensed tracking-[0.2em] text-[#F4F0E7]/80 font-bold border-l border-white/20 pl-5">
           {currentSlide.slideNumber}
         </span>
 

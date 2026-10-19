@@ -25,13 +25,13 @@ export default function DestinationsPage() {
         <div className="max-w-7xl mx-auto">
           {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <p className="text-xs uppercase tracking-[0.25em] text-[#4E5848] font-sans font-semibold mb-3">
+            <p className="font-eyebrow text-xs tracking-[0.25em] text-[#4E5848] mb-3">
               GLOBAL SANCTUARIES
             </p>
-            <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#171916] mb-6">
+            <h1 className="font-condensed text-4xl sm:text-5xl md:text-6xl text-[#171916] font-bold uppercase tracking-[0.02em] leading-[1.05] mb-6">
               Our Destinations
             </h1>
-            <p className="text-[#171916]/75 text-base sm:text-lg leading-relaxed">
+            <p className="text-[#171916]/75 text-base sm:text-lg leading-relaxed font-sans font-light">
               Carefully chosen corners of the world where culture, dramatic
               landscapes, and peerless luxury converge. Explore our portfolio of
               continents and secluded islands.
@@ -59,7 +59,7 @@ export default function DestinationsPage() {
                     className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute top-4 left-4">
-                    <span className="bg-black/50 backdrop-blur-md text-white text-[11px] font-sans font-semibold tracking-wider uppercase px-3 py-1 rounded-sm border border-white/10">
+                    <span className="bg-black/50 backdrop-blur-md text-white text-[10px] font-condensed font-bold tracking-[0.16em] uppercase px-3 py-1 rounded-sm border border-white/10">
                       {dest.region}
                     </span>
                   </div>
@@ -71,26 +71,26 @@ export default function DestinationsPage() {
                     index % 2 === 1 ? "lg:order-1" : ""
                   }`}
                 >
-                  <p className="text-xs uppercase tracking-[0.2em] text-[#B79A70] font-sans font-semibold mb-2 flex items-center gap-1.5">
+                  <p className="text-xs uppercase tracking-[0.14em] text-[#B79A70] font-condensed font-bold mb-2 flex items-center gap-1.5">
                     <MapPin className="w-3.5 h-3.5" />
                     <span>Best Time: {dest.bestTimeToVisit}</span>
                   </p>
-                  <h2 className="font-serif text-3xl sm:text-4xl text-[#171916] mb-4">
+                  <h2 className="font-condensed text-3xl sm:text-4xl text-[#171916] font-bold uppercase tracking-wide leading-tight mb-4">
                     {dest.title}
                   </h2>
-                  <p className="text-[#171916]/80 text-base leading-relaxed mb-6">
+                  <p className="text-[#171916]/80 text-base leading-relaxed mb-6 font-sans font-light">
                     {dest.description}
                   </p>
 
                   <div className="mb-8">
-                    <p className="text-xs uppercase tracking-wider font-semibold text-[#171916]/70 mb-3">
+                    <p className="text-xs font-condensed font-bold uppercase tracking-wider text-[#171916]/70 mb-3">
                       Featured Experiences:
                     </p>
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                       {dest.featuredExperiences.map((exp, i) => (
                         <li
                           key={i}
-                          className="flex items-center gap-2 text-xs sm:text-sm text-[#171916]/80"
+                          className="flex items-center gap-2 text-xs sm:text-sm text-[#171916]/80 font-sans"
                         >
                           <span className="w-1.5 h-1.5 rounded-full bg-[#B79A70]" />
                           <span>{exp}</span>
@@ -101,7 +101,7 @@ export default function DestinationsPage() {
 
                   <Link
                     href={`/destinations/${dest.slug}`}
-                    className="inline-flex items-center gap-2 bg-[#B79A70] hover:bg-[#9E825A] text-[#171916] px-6 py-3 rounded-sm text-xs font-semibold uppercase tracking-wider transition-colors shadow-sm"
+                    className="btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-sm text-xs font-bold uppercase tracking-[0.14em] shadow-sm cursor-pointer"
                   >
                     <span>Explore {dest.title}</span>
                     <ArrowRight className="w-4 h-4" />

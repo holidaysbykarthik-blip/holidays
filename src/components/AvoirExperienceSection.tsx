@@ -62,7 +62,7 @@ export default function AvoirExperienceSection({ onOpenPlanTrip }: AvoirExperien
 
         {/* Right Column: Warm Ivory Editorial Content */}
         <div className="lg:col-span-7 p-8 sm:p-12 md:p-16 lg:p-20 flex flex-col justify-center">
-          <p className="text-[12px] tracking-[0.28em] uppercase text-[#4E5848] font-sans font-semibold mb-3">
+          <p className="font-eyebrow text-[#4E5848] text-xs tracking-[0.25em] mb-3">
             THE AVOIR EXPERIENCE
           </p>
 
@@ -72,7 +72,7 @@ export default function AvoirExperienceSection({ onOpenPlanTrip }: AvoirExperien
             & Why We Do It
           </h2>
 
-          <p className="text-[#171916]/80 text-base sm:text-lg font-light leading-relaxed mb-10 max-w-xl">
+          <p className="text-[#171916]/80 text-base sm:text-lg font-light leading-relaxed mb-10 max-w-xl font-sans">
             Since our founding, Avoir Travel has always been about crafting remarkable, tailor-made trips for couples, families, and private groups around the world. Every itinerary should feel like it was made solely for you.
           </p>
 
@@ -97,7 +97,7 @@ export default function AvoirExperienceSection({ onOpenPlanTrip }: AvoirExperien
           <div>
             <button
               onClick={scrollToEnquiry}
-              className="bg-[#171916] hover:bg-[#2b3329] text-[#F4F0E7] text-xs font-sans font-bold tracking-[0.18em] uppercase px-8 py-4 rounded-sm transition-all duration-300 shadow-md inline-flex items-center gap-3 group cursor-pointer"
+              className="btn-black-tomato text-xs tracking-[0.18em] px-8 py-4 rounded-sm transition-all duration-300 shadow-md inline-flex items-center gap-3 group cursor-pointer"
             >
               <span>Plan Your Trip with Us</span>
               <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 text-[#B79A70]" />

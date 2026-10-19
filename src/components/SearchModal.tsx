@@ -76,7 +76,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
           {/* Quick Recommendations when empty */}
           {!query && (
             <div>
-              <p className="text-xs uppercase tracking-[0.2em] text-[#B79A70] mb-4">
+              <p className="font-eyebrow text-xs tracking-[0.2em] text-[#B79A70] mb-4">
                 Popular Searches
               </p>
               <div className="flex flex-wrap gap-2.5">
@@ -85,7 +85,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                     <button
                       key={tag}
                       onClick={() => setQuery(tag)}
-                      className="px-4 py-2 rounded-full border border-white/15 hover:border-[#B79A70] hover:text-[#B79A70] text-xs text-[#F4F0E7]/80 transition-colors"
+                      className="px-4 py-2 rounded-full border border-white/15 hover:border-[#B79A70] hover:text-[#B79A70] text-xs text-[#F4F0E7]/80 transition-colors font-sans"
                     >
                       {tag}
                     </button>
@@ -98,7 +98,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
           {/* Destination Results */}
           {filteredDestinations.length > 0 && (
             <div>
-              <p className="text-xs uppercase tracking-[0.2em] text-[#B79A70] mb-4 flex items-center gap-2">
+              <p className="font-eyebrow text-xs tracking-[0.2em] text-[#B79A70] mb-4 flex items-center gap-2">
                 <MapPin className="w-3.5 h-3.5" />
                 <span>Destinations ({filteredDestinations.length})</span>
               </p>
@@ -119,10 +119,10 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                       />
                     </div>
                     <div className="flex-grow min-w-0">
-                      <h4 className="font-serif text-lg text-[#F4F0E7] group-hover:text-[#B79A70] transition-colors">
+                      <h4 className="font-condensed font-bold uppercase text-lg tracking-wide text-[#F4F0E7] group-hover:text-[#B79A70] transition-colors">
                         {d.title}
                       </h4>
-                      <p className="text-xs text-[#F4F0E7]/60 truncate">
+                      <p className="text-xs text-[#F4F0E7]/60 truncate font-sans">
                         {d.region}
                       </p>
                     </div>
@@ -136,7 +136,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
           {/* Package Results */}
           {filteredPackages.length > 0 && (
             <div>
-              <p className="text-xs uppercase tracking-[0.2em] text-[#B79A70] mb-4 flex items-center gap-2">
+              <p className="font-eyebrow text-xs tracking-[0.2em] text-[#B79A70] mb-4 flex items-center gap-2">
                 <Compass className="w-3.5 h-3.5" />
                 <span>Curated Itineraries ({filteredPackages.length})</span>
               </p>
@@ -158,24 +158,24 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                     </div>
                     <div className="flex-grow min-w-0">
                       <div className="flex items-center gap-2">
-                        <span className="text-[10px] uppercase font-semibold text-[#B79A70] tracking-wider">
+                        <span className="text-[10px] font-condensed font-bold uppercase text-[#B79A70] tracking-[0.16em]">
                           {p.country}
                         </span>
                         <span className="text-xs text-[#F4F0E7]/40">•</span>
-                        <span className="text-xs text-[#F4F0E7]/60">
+                        <span className="text-xs text-[#F4F0E7]/60 font-sans">
                           {p.duration}
                         </span>
                       </div>
-                      <h4 className="font-serif text-lg text-[#F4F0E7] group-hover:text-[#B79A70] transition-colors">
+                      <h4 className="font-condensed font-bold uppercase text-lg tracking-wide text-[#F4F0E7] group-hover:text-[#B79A70] transition-colors">
                         {p.title}
                       </h4>
-                      <p className="text-xs text-[#F4F0E7]/70 truncate">
+                      <p className="text-xs text-[#F4F0E7]/70 truncate font-sans font-light">
                         {p.description}
                       </p>
                     </div>
                     <div className="text-right flex-shrink-0 hidden sm:block">
-                      <span className="block text-xs text-[#F4F0E7]/50">From</span>
-                      <span className="text-sm font-semibold text-[#B79A70]">
+                      <span className="block text-[10px] font-condensed uppercase tracking-wider text-[#F4F0E7]/50">From</span>
+                      <span className="font-condensed font-bold text-base text-[#B79A70]">
                         {p.startingPrice}
                       </span>
                     </div>

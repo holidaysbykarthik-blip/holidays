@@ -53,18 +53,18 @@ export default function EnquirySection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Left Column: Heading & Philosophy */}
           <div className="lg:col-span-5 text-[#F4F0E7]">
-            <p className="text-[12px] tracking-[0.28em] uppercase text-[#B79A70] font-sans font-semibold mb-4">
+            <p className="font-eyebrow text-[#B79A70] text-xs tracking-[0.25em] mb-4">
               START PLANNING
             </p>
-            <h2 className="font-serif text-4xl sm:text-5xl lg:text-[54px] font-normal leading-[1.08] mb-6">
+            <h2 className="font-condensed text-4xl sm:text-5xl lg:text-[54px] font-bold uppercase tracking-[0.02em] leading-[1.05] mb-6 text-[#F4F0E7]">
               Your Next Extraordinary Journey Starts Here.
             </h2>
-            <p className="text-[#F4F0E7]/80 text-base sm:text-lg font-light leading-relaxed mb-8 max-w-md">
+            <p className="text-[#F4F0E7]/80 text-base sm:text-lg font-light leading-relaxed mb-8 max-w-md font-sans">
               Tell us your travel plans, and we’ll create a personalised
               itinerary just for you.
             </p>
 
-            <div className="hidden sm:flex flex-col gap-3 pt-4 border-t border-white/15 max-w-sm">
+            <div className="hidden sm:flex flex-col gap-3 pt-4 border-t border-white/15 max-w-sm font-sans">
               <div className="flex items-center gap-3 text-sm text-[#F4F0E7]/70">
                 <span className="w-2 h-2 rounded-full bg-[#B79A70]" />
                 <span>100% Tailor-made to your preferences</span>
@@ -88,10 +88,10 @@ export default function EnquirySection() {
                   <div className="w-16 h-16 rounded-full bg-[#B79A70]/20 text-[#B79A70] flex items-center justify-center mb-5">
                     <CheckCircle2 className="w-9 h-9" />
                   </div>
-                  <h3 className="font-serif text-3xl text-[#171916] mb-3">
+                  <h3 className="font-condensed text-3xl font-bold uppercase tracking-wide text-[#171916] mb-3">
                     Thank You, {formData.name || "Traveller"}.
                   </h3>
-                  <p className="text-[#171916]/75 text-base max-w-md mb-8 leading-relaxed">
+                  <p className="text-[#171916]/75 text-base max-w-md mb-8 leading-relaxed font-sans">
                     Our Senior Journey Specialist has received your request and
                     will prepare a bespoke proposal within 24 hours.
                   </p>
@@ -101,14 +101,14 @@ export default function EnquirySection() {
                       href={`https://wa.me/${COMPANY_DETAILS.whatsappNumber.replace("+", "")}?text=${whatsappMessage}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="bg-[#25D366] hover:bg-[#20bd5a] text-white px-6 py-3 rounded-sm font-medium text-sm flex items-center justify-center gap-2 shadow-sm transition-colors"
+                      className="bg-[#25D366] hover:bg-[#20bd5a] text-white px-6 py-3 rounded-sm font-condensed font-bold uppercase tracking-[0.14em] text-xs flex items-center justify-center gap-2 shadow-sm transition-colors"
                     >
                       <Phone className="w-4 h-4" />
                       <span>Chat on WhatsApp Directly</span>
                     </a>
                     <button
                       onClick={() => setIsSubmitted(false)}
-                      className="border border-[#171916]/30 hover:border-[#171916] text-[#171916] px-6 py-3 rounded-sm font-medium text-sm transition-colors"
+                      className="border border-[#171916]/30 hover:border-[#171916] text-[#171916] px-6 py-3 rounded-sm font-condensed font-bold uppercase tracking-[0.14em] text-xs transition-colors"
                     >
                       Submit Another Enquiry
                     </button>
@@ -117,10 +117,10 @@ export default function EnquirySection() {
               ) : (
                 <>
                   <div className="mb-8">
-                    <h3 className="font-serif text-2xl sm:text-3xl text-[#171916] font-normal mb-1">
+                    <h3 className="font-condensed text-2xl sm:text-3xl font-bold uppercase tracking-wide text-[#171916] mb-1">
                       Plan Your Journey
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#171916]/60">
+                    <p className="text-xs sm:text-sm text-[#171916]/60 font-sans">
                       Fill out the form below to receive a bespoke itinerary.
                     </p>
                   </div>
@@ -129,7 +129,7 @@ export default function EnquirySection() {
                     {/* Row 1: Name and Email */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-xs font-sans font-semibold uppercase tracking-wider text-[#171916]/80 mb-1.5">
+                        <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1.5">
                           Your Name *
                         </label>
                         <input
@@ -144,7 +144,7 @@ export default function EnquirySection() {
                         />
                       </div>
                       <div>
-                        <label className="block text-xs font-sans font-semibold uppercase tracking-wider text-[#171916]/80 mb-1.5">
+                        <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1.5">
                           Email Address *
                         </label>
                         <input
@@ -155,7 +155,7 @@ export default function EnquirySection() {
                             setFormData({ ...formData, email: e.target.value })
                           }
                           placeholder="Enter your email"
-                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] placeholder:text-[#171916]/40 focus:outline-none focus:border-[#B79A70] transition-colors"
+                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] placeholder:text-[#171916]/40 focus:outline-none focus:border-[#B79A70] transition-colors font-sans"
                         />
                       </div>
                     </div>
@@ -163,7 +163,7 @@ export default function EnquirySection() {
                     {/* Row 2: Phone and Preferred Destination */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-xs font-sans font-semibold uppercase tracking-wider text-[#171916]/80 mb-1.5">
+                        <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1.5">
                           Phone / WhatsApp *
                         </label>
                         <input
@@ -174,11 +174,11 @@ export default function EnquirySection() {
                             setFormData({ ...formData, phone: e.target.value })
                           }
                           placeholder="Enter your number"
-                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] placeholder:text-[#171916]/40 focus:outline-none focus:border-[#B79A70] transition-colors"
+                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] placeholder:text-[#171916]/40 focus:outline-none focus:border-[#B79A70] transition-colors font-sans"
                         />
                       </div>
                       <div>
-                        <label className="block text-xs font-sans font-semibold uppercase tracking-wider text-[#171916]/80 mb-1.5">
+                        <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1.5">
                           Preferred Destination
                         </label>
                         <select
@@ -189,7 +189,7 @@ export default function EnquirySection() {
                               destination: e.target.value,
                             })
                           }
-                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] transition-colors"
+                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] transition-colors font-sans"
                         >
                           <option value="">Select destination</option>
                           {DESTINATIONS.map((d) => (
@@ -209,7 +209,7 @@ export default function EnquirySection() {
                     {/* Row 3: Travel Dates and Number of Travellers */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-xs font-sans font-semibold uppercase tracking-wider text-[#171916]/80 mb-1.5">
+                        <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1.5">
                           Travel Dates
                         </label>
                         <div className="relative">
@@ -223,13 +223,13 @@ export default function EnquirySection() {
                               })
                             }
                             placeholder="e.g. October 2026 or Flexible"
-                            className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] placeholder:text-[#171916]/40 focus:outline-none focus:border-[#B79A70] transition-colors pr-10"
+                            className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] placeholder:text-[#171916]/40 focus:outline-none focus:border-[#B79A70] transition-colors pr-10 font-sans"
                           />
                           <Calendar className="w-4 h-4 text-[#171916]/40 absolute right-3.5 top-3 pointer-events-none" />
                         </div>
                       </div>
                       <div>
-                        <label className="block text-xs font-sans font-semibold uppercase tracking-wider text-[#171916]/80 mb-1.5">
+                        <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1.5">
                           Number of Travellers
                         </label>
                         <select
@@ -240,7 +240,7 @@ export default function EnquirySection() {
                               travellers: e.target.value,
                             })
                           }
-                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] transition-colors"
+                          className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] transition-colors font-sans"
                         >
                           <option value="1 Solo Traveller">1 Solo Traveller</option>
                           <option value="2 Adults (Couple)">2 Adults (Couple)</option>
@@ -252,7 +252,7 @@ export default function EnquirySection() {
 
                     {/* Row 4: Approximate Budget */}
                     <div>
-                      <label className="block text-xs font-sans font-semibold uppercase tracking-wider text-[#171916]/80 mb-1.5">
+                      <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1.5">
                         Approximate Budget
                       </label>
                       <select
@@ -260,7 +260,7 @@ export default function EnquirySection() {
                         onChange={(e) =>
                           setFormData({ ...formData, budget: e.target.value })
                         }
-                        className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] transition-colors"
+                        className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] focus:outline-none focus:border-[#B79A70] transition-colors font-sans"
                       >
                         <option value="₹1,20,000 - ₹2,00,000 per person">
                           ₹1,20,000 - ₹2,00,000 per person
@@ -279,7 +279,7 @@ export default function EnquirySection() {
 
                     {/* Row 5: Additional Requirements */}
                     <div>
-                      <label className="block text-xs font-sans font-semibold uppercase tracking-wider text-[#171916]/80 mb-1.5">
+                      <label className="block text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#171916]/80 mb-1.5">
                         Additional Requirements
                       </label>
                       <textarea
@@ -292,7 +292,7 @@ export default function EnquirySection() {
                           })
                         }
                         placeholder="Tell us more about your trip, preferred stays, special celebrations, or activities..."
-                        className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] placeholder:text-[#171916]/40 focus:outline-none focus:border-[#B79A70] transition-colors resize-none"
+                        className="w-full bg-[#FAF8F4] border border-[#171916]/15 rounded-sm px-4 py-2.5 text-sm text-[#171916] placeholder:text-[#171916]/40 focus:outline-none focus:border-[#B79A70] transition-colors resize-none font-sans"
                       />
                     </div>
 
@@ -300,7 +300,7 @@ export default function EnquirySection() {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full bg-[#B79A70] hover:bg-[#9E825A] text-[#171916] font-medium text-sm tracking-wide py-3.5 rounded-sm transition-all duration-300 shadow-md hover:shadow-lg flex items-center justify-center gap-2 group cursor-pointer disabled:opacity-75"
+                      className="w-full btn-gold text-sm tracking-[0.16em] py-3.5 rounded-sm flex items-center justify-center gap-2 group cursor-pointer disabled:opacity-75"
                     >
                       {isSubmitting ? (
                         <span>Crafting Your Request...</span>

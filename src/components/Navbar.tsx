@@ -44,13 +44,13 @@ export default function Navbar({ onOpenSearch, onOpenPlanTrip }: NavbarProps) {
             <span className="font-serif text-2xl md:text-3xl font-light tracking-[0.25em] transition-colors group-hover:text-[#B79A70]">
               AVOIR
             </span>
-            <span className="text-[9px] tracking-[0.45em] text-[#B79A70] -mt-1 font-sans">
+            <span className="text-[9px] tracking-[0.45em] text-[#B79A70] -mt-1 font-condensed font-bold uppercase">
               TRAVEL
             </span>
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-9 text-[13px] tracking-[0.14em] uppercase text-[#F4F0E7]/90 font-medium">
+          <nav className="hidden lg:flex items-center gap-9 text-[13px] tracking-[0.14em] uppercase text-[#F4F0E7]/90 font-nav">
             <Link
               href="/journeys"
               className="hover:text-[#B79A70] transition-colors duration-200 relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-[#B79A70] hover:after:w-full after:transition-all after:duration-300"
@@ -95,7 +95,7 @@ export default function Navbar({ onOpenSearch, onOpenPlanTrip }: NavbarProps) {
 
             <button
               onClick={onOpenPlanTrip}
-              className="bg-[#B79A70] hover:bg-[#9E825A] text-[#171916] text-[13px] font-medium tracking-[0.06em] px-5 py-2.5 rounded-sm transition-all duration-300 shadow-md hover:shadow-lg flex items-center gap-2 group cursor-pointer"
+              className="btn-gold text-[12px] px-5 py-2.5 rounded-sm flex items-center gap-2 group cursor-pointer"
             >
               <span>Plan Your Trip</span>
               <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
@@ -133,42 +133,42 @@ export default function Navbar({ onOpenSearch, onOpenPlanTrip }: NavbarProps) {
             <Link
               href="/"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="text-2xl font-serif text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
+              className="text-2xl font-condensed uppercase font-bold tracking-[0.06em] text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
             >
               Home
             </Link>
             <Link
               href="/journeys"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="text-2xl font-serif text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
+              className="text-2xl font-condensed uppercase font-bold tracking-[0.06em] text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
             >
               Journeys & Packages
             </Link>
             <Link
               href="/destinations"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="text-2xl font-serif text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
+              className="text-2xl font-condensed uppercase font-bold tracking-[0.06em] text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
             >
               Destinations
             </Link>
             <Link
               href="/about"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="text-2xl font-serif text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
+              className="text-2xl font-condensed uppercase font-bold tracking-[0.06em] text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
             >
               About Avoir
             </Link>
             <Link
               href="/visa"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="text-2xl font-serif text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
+              className="text-2xl font-condensed uppercase font-bold tracking-[0.06em] text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
             >
               Visa Assistance
             </Link>
             <Link
               href="/contact"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="text-2xl font-serif text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
+              className="text-2xl font-condensed uppercase font-bold tracking-[0.06em] text-[#F4F0E7] hover:text-[#B79A70] transition-colors"
             >
               Contact Us
             </Link>
@@ -180,7 +180,7 @@ export default function Navbar({ onOpenSearch, onOpenPlanTrip }: NavbarProps) {
                 setIsMobileMenuOpen(false);
                 if (onOpenPlanTrip) onOpenPlanTrip();
               }}
-              className="w-full bg-[#B79A70] hover:bg-[#9E825A] text-[#171916] text-center py-3.5 rounded-sm font-medium tracking-wide flex items-center justify-center gap-2"
+              className="w-full btn-gold py-3.5 rounded-sm text-sm tracking-[0.14em] flex items-center justify-center gap-2 cursor-pointer"
             >
               <span>Plan Your Trip</span>
               <ArrowRight className="w-4 h-4" />

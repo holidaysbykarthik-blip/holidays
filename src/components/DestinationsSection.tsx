@@ -12,22 +12,22 @@ export default function DestinationsSection() {
         {/* Header Row */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-12 md:mb-16 gap-6">
           <div>
-            <p className="text-[12px] tracking-[0.28em] uppercase text-[#4E5848] font-sans font-semibold mb-3">
+            <p className="font-eyebrow text-[#4E5848] text-xs tracking-[0.25em] mb-3">
               DISCOVER
             </p>
-            <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#171916] font-normal tracking-[-0.01em]">
+            <h2 className="font-condensed text-4xl sm:text-5xl md:text-6xl text-[#171916] font-bold uppercase tracking-[0.02em] leading-[1.05]">
               Our Destinations
             </h2>
           </div>
 
           <div className="flex flex-col sm:flex-row sm:items-center justify-between lg:justify-end gap-6 max-w-xl">
-            <p className="text-[#171916]/75 text-sm sm:text-base font-light leading-relaxed">
+            <p className="text-[#171916]/75 text-sm sm:text-base font-light leading-relaxed font-sans">
               Extraordinary places, carefully chosen. From pristine islands to
               cultural capitals, explore a world of possibilities.
             </p>
             <Link
               href="/destinations"
-              className="inline-flex items-center gap-2 text-xs md:text-sm tracking-[0.12em] uppercase font-sans font-semibold text-[#171916] hover:text-[#B79A70] transition-colors whitespace-nowrap group self-start sm:self-auto"
+              className="inline-flex items-center gap-2 text-xs md:text-sm tracking-[0.14em] uppercase font-condensed font-bold text-[#171916] hover:text-[#B79A70] transition-colors whitespace-nowrap group self-start sm:self-auto"
             >
               <span>View All Destinations</span>
               <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 text-[#B79A70]" />
@@ -57,14 +57,14 @@ export default function DestinationsSection() {
 
               {/* Top Region Pill (subtle) */}
               <div className="absolute top-4 left-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                <span className="text-[10px] tracking-wider uppercase text-white/90 bg-black/40 backdrop-blur-md px-2.5 py-1 rounded-sm border border-white/10">
+                <span className="text-[10px] tracking-[0.16em] uppercase font-condensed font-bold text-white/90 bg-black/40 backdrop-blur-md px-2.5 py-1 rounded-sm border border-white/10">
                   {dest.region}
                 </span>
               </div>
 
               {/* Bottom Content Area */}
               <div className="absolute inset-x-0 bottom-0 p-5 md:p-6 flex flex-col justify-end text-white">
-                <h3 className="font-serif text-2xl md:text-[28px] font-normal leading-tight text-[#F4F0E7] group-hover:text-[#B79A70] transition-colors duration-300">
+                <h3 className="font-condensed text-2xl md:text-[28px] font-bold uppercase tracking-wide leading-tight text-[#F4F0E7] group-hover:text-[#B79A70] transition-colors duration-300">
                   {dest.title}
                 </h3>
 

@@ -25,13 +25,13 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-20">
-            <p className="text-xs uppercase tracking-[0.25em] text-[#B79A70] font-sans font-semibold mb-3">
+            <p className="font-eyebrow text-xs tracking-[0.25em] text-[#B79A70] mb-3">
               THE AVOIR PHILOSOPHY
             </p>
-            <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-[#F4F0E7] mb-6">
+            <h1 className="font-condensed text-4xl sm:text-5xl md:text-6xl text-[#F4F0E7] font-bold uppercase tracking-[0.02em] leading-[1.05] mb-6">
               The World, Beyond the Ordinary
             </h1>
-            <p className="text-[#F4F0E7]/80 text-base sm:text-lg leading-relaxed">
+            <p className="text-[#F4F0E7]/80 text-base sm:text-lg leading-relaxed font-sans font-light">
               We’re Avoir – creators of unique, perfectly-tailored travel
               experiences. We’re on a journey to transform ordinary trips into
               extraordinary ones by spending over 100 hours crafting each
@@ -52,7 +52,7 @@ export default function AboutPage() {
             </div>
 
             <div className="lg:col-span-6 space-y-6">
-              <p className="text-xs uppercase tracking-[0.25em] text-[#B79A70] font-sans font-semibold">
+              <p className="font-eyebrow text-xs tracking-[0.25em] text-[#B79A70]">
                 OUR MISSION
               </p>
               <h2 className="font-condensed text-4xl sm:text-5xl md:text-[54px] font-bold uppercase tracking-[0.02em] text-[#F4F0E7] leading-[1.05]">
@@ -60,17 +60,17 @@ export default function AboutPage() {
                 <br />
                 And Why We Do It
               </h2>
-              <p className="text-[#F4F0E7]/85 text-base sm:text-lg leading-relaxed font-light">
+              <p className="text-[#F4F0E7]/85 text-base sm:text-lg leading-relaxed font-light font-sans">
                 Since our founding, Avoir Travel has always been about crafting remarkable, tailor-made trips for families, couples, and private groups around the world. We spend over 100 hours getting to know you to create trips that are 200% bespoke, every single time.
               </p>
-              <p className="text-[#F4F0E7]/75 text-sm sm:text-base leading-relaxed font-light">
+              <p className="text-[#F4F0E7]/75 text-sm sm:text-base leading-relaxed font-light font-sans">
                 Travel isn’t just about seeing famous landmarks; it’s about the rare, quiet moments that stay with you forever. The scent of lemon groves above the Amalfi cliffs, or the hush of Arctic snow beneath dancing green skies.
               </p>
 
               <div className="pt-4">
                 <button
                   onClick={() => setIsPlanDrawerOpen(true)}
-                  className="bg-black hover:bg-[#20241f] border border-white/20 text-[#F4F0E7] px-8 py-4 rounded-sm font-sans font-bold text-xs uppercase tracking-[0.2em] transition-all inline-flex items-center gap-3 shadow-lg cursor-pointer"
+                  className="btn-black-tomato px-8 py-4 rounded-sm text-xs tracking-[0.2em] transition-all inline-flex items-center gap-3 shadow-lg cursor-pointer"
                 >
                   <span>Plan With A Specialist</span>
                   <ArrowRight className="w-4 h-4 text-[#B79A70]" />
@@ -82,34 +82,34 @@ export default function AboutPage() {
           {/* Stats Bar */}
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 bg-[#20241F] border border-white/10 rounded-sm p-8 sm:p-12 mb-24 text-center">
             <div>
-              <p className="font-serif text-4xl sm:text-5xl text-[#B79A70] mb-1">
+              <p className="font-condensed font-bold text-4xl sm:text-5xl text-[#B79A70] mb-1">
                 40+
               </p>
-              <p className="text-xs uppercase tracking-wider text-[#F4F0E7]/60">
+              <p className="text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#F4F0E7]/60">
                 Handpicked Destinations
               </p>
             </div>
             <div>
-              <p className="font-serif text-4xl sm:text-5xl text-[#B79A70] mb-1">
+              <p className="font-condensed font-bold text-4xl sm:text-5xl text-[#B79A70] mb-1">
                 100+
               </p>
-              <p className="text-xs uppercase tracking-wider text-[#F4F0E7]/60">
+              <p className="text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#F4F0E7]/60">
                 Hours Invested per Itinerary
               </p>
             </div>
             <div>
-              <p className="font-serif text-4xl sm:text-5xl text-[#B79A70] mb-1">
+              <p className="font-condensed font-bold text-4xl sm:text-5xl text-[#B79A70] mb-1">
                 24/7
               </p>
-              <p className="text-xs uppercase tracking-wider text-[#F4F0E7]/60">
+              <p className="text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#F4F0E7]/60">
                 Exclusive Travel Concierge
               </p>
             </div>
             <div>
-              <p className="font-serif text-4xl sm:text-5xl text-[#B79A70] mb-1">
+              <p className="font-condensed font-bold text-4xl sm:text-5xl text-[#B79A70] mb-1">
                 4.9★
               </p>
-              <p className="text-xs uppercase tracking-wider text-[#F4F0E7]/60">
+              <p className="text-xs font-condensed font-bold uppercase tracking-[0.14em] text-[#F4F0E7]/60">
                 Guest Experience Rating
               </p>
             </div>
@@ -118,10 +118,10 @@ export default function AboutPage() {
           {/* Our Core Values */}
           <div className="mb-20">
             <div className="text-center max-w-2xl mx-auto mb-14">
-              <p className="text-xs uppercase tracking-[0.25em] text-[#B79A70] font-sans font-semibold mb-2">
+              <p className="font-eyebrow text-xs tracking-[0.25em] text-[#B79A70] mb-2">
                 OUR PROMISE
               </p>
-              <h3 className="font-serif text-3xl sm:text-4xl text-[#F4F0E7]">
+              <h3 className="font-condensed text-3xl sm:text-4xl text-[#F4F0E7] font-bold uppercase tracking-wide">
                 The Three Pillars of Avoir
               </h3>
             </div>
@@ -129,10 +129,10 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="bg-[#20241F] border border-white/10 p-8 rounded-sm">
                 <Compass className="w-8 h-8 text-[#B79A70] mb-5 stroke-[1.25]" />
-                <h4 className="font-serif text-xl text-[#F4F0E7] mb-3">
+                <h4 className="font-condensed text-xl text-[#F4F0E7] font-bold uppercase tracking-wide mb-3">
                   Tailored to Perfection
                 </h4>
-                <p className="text-sm text-[#F4F0E7]/70 leading-relaxed font-light">
+                <p className="text-sm text-[#F4F0E7]/70 leading-relaxed font-light font-sans">
                   Every itinerary is crafted from scratch, based around exactly
                   what is important to you. No cookie-cutter packages or
                   compromises.
@@ -141,10 +141,10 @@ export default function AboutPage() {
 
               <div className="bg-[#20241F] border border-white/10 p-8 rounded-sm">
                 <Award className="w-8 h-8 text-[#B79A70] mb-5 stroke-[1.25]" />
-                <h4 className="font-serif text-xl text-[#F4F0E7] mb-3">
+                <h4 className="font-condensed text-xl text-[#F4F0E7] font-bold uppercase tracking-wide mb-3">
                   True Value for Money
                 </h4>
-                <p className="text-sm text-[#F4F0E7]/70 leading-relaxed font-light">
+                <p className="text-sm text-[#F4F0E7]/70 leading-relaxed font-light font-sans">
                   We use our insider relationships to negotiate complimentary
                   upgrades, VIP amenities, and exceptional value that elevates
                   your investment.
@@ -153,10 +153,10 @@ export default function AboutPage() {
 
               <div className="bg-[#20241F] border border-white/10 p-8 rounded-sm">
                 <HeartHandshake className="w-8 h-8 text-[#B79A70] mb-5 stroke-[1.25]" />
-                <h4 className="font-serif text-xl text-[#F4F0E7] mb-3">
+                <h4 className="font-condensed text-xl text-[#F4F0E7] font-bold uppercase tracking-wide mb-3">
                   Unwavering 24/7 Care
                 </h4>
-                <p className="text-sm text-[#F4F0E7]/70 leading-relaxed font-light">
+                <p className="text-sm text-[#F4F0E7]/70 leading-relaxed font-light font-sans">
                   You are never alone. From takeoff to return touchdown, our
                   dedicated Bangalore concierge team is just a call or WhatsApp
                   away.

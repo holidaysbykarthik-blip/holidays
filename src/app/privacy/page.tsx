@@ -9,14 +9,14 @@ export default function PrivacyPage() {
       <Navbar />
 
       <main className="flex-grow pt-36 pb-24 px-6 md:px-12 max-w-4xl mx-auto">
-        <p className="text-xs uppercase tracking-[0.25em] text-[#B79A70] font-sans font-semibold mb-3">
+        <p className="font-eyebrow mb-3">
           LEGAL PRIVACY & DATA CONFIDENTIALITY
         </p>
-        <h1 className="font-serif text-4xl sm:text-5xl text-[#F4F0E7] mb-8">
+        <h1 className="font-condensed text-4xl sm:text-5xl md:text-6xl font-bold uppercase tracking-[0.02em] text-[#F4F0E7] mb-8">
           Privacy Policy
         </h1>
 
-        <div className="space-y-6 text-sm text-[#F4F0E7]/80 leading-relaxed font-light">
+        <div className="space-y-6 text-sm text-[#F4F0E7]/80 leading-relaxed font-sans font-light">
           <p>
             At Avoir Travel Private Limited, we hold the privacy and discretion of
             our discerning clientele with the highest regard. This Privacy
@@ -24,7 +24,7 @@ export default function PrivacyPage() {
             details in the curation of bespoke travel itineraries.
           </p>
 
-          <h2 className="font-serif text-2xl text-[#F4F0E7] pt-4">
+          <h2 className="font-condensed text-xl sm:text-2xl font-bold uppercase tracking-[0.04em] text-[#F4F0E7] pt-4">
             Information We Collect
           </h2>
           <p>
@@ -35,7 +35,7 @@ export default function PrivacyPage() {
             preferences, billing contacts, and communication records.
           </p>
 
-          <h2 className="font-serif text-2xl text-[#F4F0E7] pt-4">
+          <h2 className="font-condensed text-xl sm:text-2xl font-bold uppercase tracking-[0.04em] text-[#F4F0E7] pt-4">
             Confidentiality & Partner Disclosures
           </h2>
           <p>
@@ -46,7 +46,7 @@ export default function PrivacyPage() {
             personal data to third-party marketing entities.
           </p>
 
-          <h2 className="font-serif text-2xl text-[#F4F0E7] pt-4">
+          <h2 className="font-condensed text-xl sm:text-2xl font-bold uppercase tracking-[0.04em] text-[#F4F0E7] pt-4">
             Security Measures
           </h2>
           <p>
