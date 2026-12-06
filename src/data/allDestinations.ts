@@ -460,6 +460,28 @@ export const DESTINATIONS: Destination[] = [
     ],
     popularPackages: ["belgium-flemish-wonders"],
   },
+  {
+    id: "slovakia",
+    slug: "slovakia",
+    title: "Slovakia",
+    subtitle: "Danube riverside charm, medieval Bratislava & High Tatras peaks",
+    region: "Central Europe",
+    category: "Europe",
+    image: "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?q=80&w=1200&auto=format&fit=crop",
+    description: "Nestled in the heart of Central Europe, Slovakia blends the baroque elegance of Bratislava's Old Town along the Danube with dramatic alpine peaks in the High Tatras, fairytale castles like Spis and Bojnice, and centuries-old thermal spa traditions.",
+    bestTimeToVisit: "May to September",
+    capital: "Bratislava",
+    currency: "Euro (EUR)",
+    language: "Slovak",
+    timeDifference: "GMT+1",
+    featuredExperiences: [
+      "Private walking tour of Bratislava Castle and the cobblestone Old Town",
+      "Scenic Danube river cruise linking Vienna, Bratislava, and Budapest",
+      "Guided alpine excursion through the High Tatras mountain peaks",
+      "Private wine tasting along the Small Carpathian Wine Route",
+    ],
+    popularPackages: [],
+  },
 
   // ==========================================
   // ISLANDS (Fetched from avoirtravel.com/product-category/islands/)

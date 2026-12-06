@@ -59,6 +59,36 @@ body {
 .font-eyebrow {
   font-family: var(--font-condensed);
   text-transform: uppercase;
+}
+
+/* Editorial Ivory Background with Topographic Contour Lines & Ambient Glow */
+.bg-editorial-ivory {
+  background-color: #F4F0E7;
+  background-image:
+    radial-gradient(at 15% 10%, rgba(183, 154, 112, 0.14) 0px, transparent 50%),
+    radial-gradient(at 85% 25%, rgba(78, 88, 72, 0.08) 0px, transparent 45%),
+    radial-gradient(at 50% 85%, rgba(183, 154, 112, 0.10) 0px, transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23B79A70' stroke-opacity='0.32' stroke-width='1.5'%3E%3Cpath d='M-50 120 C 80 40, 180 200, 320 110 C 440 30, 520 160, 650 120'/%3E%3Cpath d='M-50 165 C 95 85, 195 235, 335 150 C 455 75, 535 195, 650 165'/%3E%3Cpath d='M-50 215 C 110 135, 210 275, 350 195 C 470 120, 550 235, 650 215'/%3E%3Cpath d='M-50 380 C 70 310, 170 460, 300 370 C 430 280, 510 420, 650 380'/%3E%3Cpath d='M-50 430 C 85 360, 185 500, 315 415 C 445 330, 525 460, 650 430'/%3E%3Cpath d='M-50 480 C 100 410, 200 540, 330 460 C 460 380, 540 500, 650 480'/%3E%3Ccircle cx='170' cy='280' r='55'/%3E%3Ccircle cx='170' cy='280' r='90'/%3E%3Ccircle cx='470' cy='260' r='45'/%3E%3Ccircle cx='470' cy='260' r='80'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 100% 100%, 100% 100%, 100% 100%, 600px 600px;
+}
+
+/* Smooth Luxury Card Hover Transition */
+.hover-card-lift {
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease;
+}
+
+.hover-card-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -15px rgba(23, 25, 22, 0.16), 0 0 0 1px rgba(183, 154, 112, 0.35);
+  border-color: rgba(183, 154, 112, 0.5);
+}
+
+.font-eyebrow {
+  font-family: var(--font-condensed);
+  text-transform: uppercase;
   font-weight: 700;
   letter-spacing: 0.25em;
   font-size: 0.75rem;

@@ -28,6 +28,7 @@ export default function DestinationsPage() {
   const [isPlanDrawerOpen, setIsPlanDrawerOpen] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
   const [searchQuery, setSearchQuery] = useState<string>("");
+  const [mousePos, setMousePos] = useState<{ x: number; y: number } | null>(null);
 
   // Category counts based on COUNTRY_DESTINATIONS
   const categoryCounts = useMemo(() => {
@@ -62,13 +63,26 @@ export default function DestinationsPage() {
   }, [selectedCategory, searchQuery]);
 
   return (
-    <div className="min-h-screen bg-[#F4F0E7] text-[#171916] flex flex-col">
+    <div
+      onMouseMove={(e) => setMousePos({ x: e.clientX, y: e.clientY })}
+      onMouseLeave={() => setMousePos(null)}
+      className="min-h-screen bg-editorial-ivory text-[#171916] flex flex-col relative overflow-hidden"
+    >
+      {/* Interactive Mouse-Following Warm Gold Spotlight */}
+      {mousePos && (
+        <div
+          className="pointer-events-none fixed inset-0 z-0 transition-opacity duration-500"
+          style={{
+            background: `radial-gradient(520px circle at ${mousePos.x}px ${mousePos.y}px, rgba(183, 154, 112, 0.14), transparent 70%)`,
+          }}
+        />
+      )}
       <Navbar
         onOpenSearch={() => setIsSearchOpen(true)}
         onOpenPlanTrip={() => setIsPlanDrawerOpen(true)}
       />
 
-      <main className="flex-grow pt-28 md:pt-36 pb-24 px-6 md:px-12">
+      <main className="flex-grow pt-28 md:pt-36 pb-24 px-6 md:px-12 relative z-10">
         <div className="max-w-7xl mx-auto">
           {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">
@@ -194,7 +208,7 @@ export default function DestinationsPage() {
               {filteredDestinations.map((dest) => (
                 <div
                   key={dest.id}
-                  className="group bg-[#EDE7DE] rounded-sm overflow-hidden border border-[#171916]/10 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col"
+                  className="group bg-[#EDE7DE]/95 backdrop-blur-sm rounded-sm overflow-hidden border border-[#171916]/10 shadow-sm hover-card-lift flex flex-col"
                 >
                   {/* Card Image */}
                   <Link
